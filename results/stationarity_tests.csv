@@ -1,0 +1,5 @@
+,ADF_stat,ADF_p,KPSS_stat,KPSS_p
+Daily series,-4.4411,0.0003,0.0557,0.1
+"Daily, seasonal diff (365)",-17.5781,0.0,0.3157,0.1
+Monthly means,-1.8952,0.3343,0.028,0.1
+"Monthly, seasonal diff (12)",-4.7474,0.0001,0.1719,0.1
